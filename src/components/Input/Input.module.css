@@ -1,0 +1,33 @@
+.journal_form__input-description {
+    font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    background: none;
+    border: none;
+    margin-left: 60px;
+    max-width: 100%;
+
+}
+
+.journal_form__input-date{
+    display: flex;
+    gap: 50px;
+    background: none;
+    border: none;
+    font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: #fff;
+    margin-left: 70px;
+}
+
+.journal_form__input-title{
+    width: 100%;
+    font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 32px;
+    color: #fff;
+    background: none;
+    border: none;
+}

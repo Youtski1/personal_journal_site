@@ -1,0 +1,24 @@
+
+.button {
+  border-radius: 6px;
+  border: 1px solid transparent;
+  padding: 8px 30px;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  width: 135px;
+  height: 42px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.25s;
+  border:none;
+}
+
+.accent:hover {
+    background: #646cff;
+}
+
+
+.accent {
+    background: #312eb5;
+}

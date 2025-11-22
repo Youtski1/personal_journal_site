@@ -1,0 +1,74 @@
+.journal_form {
+    display: flex;
+    position: relative;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.journal_form__input-text{
+    background: none;
+    border: none;
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 175%;
+    color: #fff;
+}
+
+
+
+.invalid::after{
+    content: url('/public/error.png');
+    transform: scale(0.01);
+    width: 50px;
+    height: 50px;
+    margin-left: auto;
+}
+
+.field_title {
+    display: flex;
+}
+
+.field_text {
+    display: flex;
+    width: 100%;
+}
+
+
+.label {
+    display: flex;
+    align-items: center;
+    gap:25px;
+}
+
+.field_description {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.6);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+    border-radius: 1px;
+}
+
+
+.field_date {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+    font-family: var(--second-family);
+    font-weight: 600;
+    font-size: 15px;
+    color: rgba(255, 255, 255, 0.6);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    padding-bottom: 10px;
+    border-radius: 1px;
+}
+
+
+
+
+

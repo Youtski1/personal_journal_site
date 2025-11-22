@@ -1,0 +1,9 @@
+.remove_button {
+  background: #181818;
+  border: none;
+  transition: 1s;
+}
+
+.remove_button:hover {
+  transform: scale(1.3);
+}
